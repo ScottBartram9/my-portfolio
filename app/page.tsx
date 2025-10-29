@@ -13,7 +13,7 @@ export default function Home() {
             Cybersecurity Professional
           </p>
           <Button asChild>
-            <a href="https://github.com/scottbartram9" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/scottbartram9" target="_blank" rel="noopener noreferrer" className="text-gray-100 dark:text-gray-200">
               GitHub
             </a>
           </Button>
